@@ -1,0 +1,30 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/host-app/node_modules
+/remote-app/node_modules
+host-app/.pnp
+remote-app/.pnp.js
+
+# testing
+/host-app/coverage
+/remote-app/coverage
+
+# production
+/host-app/build
+/remote-app/build
+# misc
+/host-app/.DS_Store
+/host-app/.env.local
+/host-app/.env.development.local
+/host-app/.env.test.local
+/host-app/.env.production.local
+
+/remote-app/.DS_Store
+/remote-app/.env.local
+/remote-app/.env.development.local
+/remote-app/.env.test.local
+/remote-app/.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
